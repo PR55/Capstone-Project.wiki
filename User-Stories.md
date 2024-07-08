@@ -1,20 +1,21 @@
 # Products
 ## View and Search
 * As a user and guest I want to be able to search specific products in the section I have currently accessed.
-    * I want to search for products that are for sale and inspect for more details
+ * I want to search for products that are for sale and inspect for more details
+ * As a user I want to see and manage all products I have posted 
 
 ## Creation
 * As a user I want to be able to sell my products for a profit.
-    * I want to make a profit on collector's items
-
+ * I want to make a profit on collector and not in production items 
+  * Fill out a form on the `a`
 ## Updating
 * As a user I want to update the products I have for sale, and adapt to a changing market and provide previously missing info.
     * This way I can change the price if it turns out my item is rarer than I thought.
 
 ## Deleting
 * As a user I want to be able to delete a product I have for sale before it is sold.
-  * This way I can change my mind
-    * I want a simple ui, as mush as possible, and a confirmation to make sure I want to delete the product I am selling.
+  * This way I can remove a product if I change my mind
+    * Will be accessed via a button next to update, using a modal prompt to verify if the user wants to delete the product post.
 
 # Transactions
 ## View
