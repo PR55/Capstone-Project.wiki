@@ -27,7 +27,14 @@
 * A user can update the rating if they already made one for that seller
 * A user can delete their ratings if they don't want to update them
 
-## (BONUS) Article Comments
+# Bonus
+## Article Comments
+* Users can post a comment on an article
+* Guests and Users can read these comments
+* Users can edit their comments
+* Users can delete their comments
+
+## Article Ratings
 * Users can post a comment on an article
 * Guests and Users can read these comments
 * Users can edit their comments
