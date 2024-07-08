@@ -11,7 +11,7 @@
 
    * As a user, I want an immediate transaction on an item or to add it to my cart
       * If immediate, a button on the detail page will send a request if anymore are in stock. If so, a logged in user will have a new transaction made for one copy of the item. If out of stock or not enough in stock, an alert will appear to notify the user
-      * If add to cart, will add the item amount to the cart in the local storage.
+      * If add to cart, will add the item amount to the cart if valid.
 
 **Creation**
 * As a user I want to be able to sell my products for a profit.
