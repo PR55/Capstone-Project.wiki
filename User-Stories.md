@@ -37,6 +37,7 @@
         * View a specific article at `/articles/:articleId`
     * View all articles you own on the user profile page
         * View at the user profile at the link of `/user/articles`
+
 **Creation**
 * As a user I want to be able to post new news about products and games online.
     * Make an article as a user
