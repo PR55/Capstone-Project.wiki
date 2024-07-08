@@ -13,7 +13,7 @@
 
 ## Deleting
 * As a user I want to be able to delete a product I have for sale before it is sold.
-> * This way I can change my mind
+  * This way I can change my mind
     * I want a simple ui, as mush as possible, and a confirmation to make sure I want to delete the product I am selling.
 
 # Transactions
