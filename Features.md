@@ -6,13 +6,7 @@
 * Allow users to post new products for sale
 * Allow users to update their posting
 * Allow users to delete their postings of unclosed sales
-
-## Available Traditional Products
-
-* Display all available Products, and the type of product
-* Allow users to post new products for sale
-* Allow users to update their posting
-* Allow users to delete their postings of unclosed sales
+* Two sections designated by a boolean, traditional and electronic
 
 ## Transactions
 
@@ -27,10 +21,9 @@
 * Users can update their articles, to display
 * User can delete their own articles
 
-## (BONUS) User Ratings
-
+## User Ratings
 * A user has their average rating displayed on their profile
-* Allow a user to rate another
-* A user can update their rating if they already made one
+* Allow a user to rate a seller
+* A user can update the rating if they already made one for that seller
 * A user can delete their ratings if they don't want to update them
 
