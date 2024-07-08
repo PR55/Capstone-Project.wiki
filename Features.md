@@ -1,6 +1,6 @@
 # Capstone Features
 
-## Available Electronic Products
+## Products
 
 * Display all available Products, and the type of product
 * Allow users to post new products for sale
