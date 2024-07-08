@@ -15,8 +15,8 @@
 
 ## Creation
 * As a user I want to be able to sell my products for a profit.
- * I want to make a profit on collector and not in production items 
-  * Fill out a form on the `/products/new` page to post a product
+    * I want to make a profit on collector and not in production items 
+         * Fill out a form on the `/products/new` page to post a product
 ## Updating
 * As a user I want to update the products I have for sale, and adapt to a changing market and provide previously missing info.
  * This way I can change the price if it turns out my item is rarer than I thought.
