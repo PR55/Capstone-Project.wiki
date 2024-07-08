@@ -21,7 +21,13 @@
 * A user can update and unshipped order
 * A user can delete a transaction before it ships or after it is delivered 
 
-## User/Seller Ratings
+## Articles to display news
+* User can make an article, to display new game news with sources they found
+* Users have their articles available to be searched in the traditional and electronic sections
+* Users can update their articles, to display
+* User can delete their own articles
+
+## (BONUS) User Ratings
 
 * A user has their average rating displayed on their profile
 * Allow a user to rate another
