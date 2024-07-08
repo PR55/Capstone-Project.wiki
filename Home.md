@@ -1,1 +1,1 @@
-Welcome to the for my Capstone Project!
+Welcome to the repo for my Capstone Project!
