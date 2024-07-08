@@ -1,7 +1,7 @@
 # Products
 ## View and Search
 * As a user and guest I want to be able to search specific products in the section I have currently accessed.
-** I want to search for products that are for sale and inspect for more details
+    * I want to search for products that are for sale and inspect for more details
 
 ## Creation
 * As a user I want to be able to sell my products for a profit.
