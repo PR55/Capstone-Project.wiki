@@ -1,5 +1,5 @@
 # Splash Page
-![homepage-Guest](https://github.com/PR55/Capstone-Project/assets/56834312/77934698-ff80-4e22-838a-3c5b499883c2)
+![homepage-Guest](https://github.com/PR55/Capstone-Project/assets/56834312/91c32df0-d9b0-47cf-b823-906617dd4779)
 # Logged In
 ![homepage-Logged-In](https://github.com/PR55/Capstone-Project/assets/56834312/481204bd-916c-46bf-8d19-47732c8c3007)
 # Product Browser
