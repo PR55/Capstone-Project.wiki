@@ -1,4 +1,4 @@
-# Capstone Features
+# ELot Features
 
 ## Products
 
