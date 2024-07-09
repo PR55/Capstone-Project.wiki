@@ -1,6 +1,13 @@
 #Styling:
 
-Background Color: #001
+Font: Wittgenstein![Wittgenstein](https://fonts.google.com/share?selection.family=Wittgenstein:ital,wght@0,400..900;1,400..900)
+
+Background Color: #EAFFFD
+Navigation And Footer Color: #EEF4ED
+Text Color: #000F08
+Delete Button Color: #A20021
+Purchase Now Button Color: #1673FF
+Add to cart button color: #1688E6
 
 # Splash Page
 ![homepage-Guest](https://github.com/PR55/Capstone-Project/assets/56834312/91c32df0-d9b0-47cf-b823-906617dd4779)
