@@ -9,7 +9,7 @@
 # Product Create/Edit
 ![product-form](https://github.com/PR55/Capstone-Project/assets/56834312/d5aa2751-a873-45fe-9c94-4d045e4da499)
 # User Management Page Products
-![profile-manage](https://github.com/PR55/Capstone-Project/assets/56834312/63bbebc4-fca7-44aa-b3a3-757e9a35f6e2)
+![profile-manage](https://github.com/PR55/Capstone-Project/assets/56834312/fb767d58-1de6-4d83-af49-b72644b1663c)
 # Cart
 ![cart](https://github.com/PR55/Capstone-Project/assets/56834312/edeff904-d4c0-4d31-b4e0-e2829cd223df)
 # Article Browser
