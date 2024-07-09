@@ -3,10 +3,15 @@
 Font: [Wittgenstein](https://fonts.google.com/share?selection.family=Wittgenstein:ital,wght@0,400..900;1,400..900)
 
 Background Color: #EAFFFD
+
 Navigation And Footer Color: #EEF4ED
+
 Text Color: #000F08
+
 Delete Button Color: #A20021
+
 Purchase Now Button Color: #1673FF
+
 Add to cart button color: #1688E6
 
 # Splash Page
