@@ -16,6 +16,10 @@ Add to cart button color: #1688E6
 
 # Splash Page
 ![homepage-Guest](https://github.com/PR55/Capstone-Project/assets/56834312/91c32df0-d9b0-47cf-b823-906617dd4779)
+# Sign Up
+![sign-up-form](https://github.com/PR55/Capstone-Project/assets/56834312/502d64cf-818f-447f-8a01-6c60f6ead8fc)
+#Log In
+![log-in-form](https://github.com/PR55/Capstone-Project/assets/56834312/77575df5-97d8-4960-b392-314a74868275)
 # Logged In
 ![homepage-Logged-In](https://github.com/PR55/Capstone-Project/assets/56834312/481204bd-916c-46bf-8d19-47732c8c3007)
 # Product Browser
