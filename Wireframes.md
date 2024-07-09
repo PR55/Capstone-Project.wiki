@@ -1,6 +1,6 @@
 #Styling:
 
-Font: Wittgenstein![Wittgenstein](https://fonts.google.com/share?selection.family=Wittgenstein:ital,wght@0,400..900;1,400..900)
+Font: [Wittgenstein](https://fonts.google.com/share?selection.family=Wittgenstein:ital,wght@0,400..900;1,400..900)
 
 Background Color: #EAFFFD
 Navigation And Footer Color: #EEF4ED
