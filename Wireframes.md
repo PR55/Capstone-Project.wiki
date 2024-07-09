@@ -7,10 +7,16 @@
 # Product Single View
 ![product-view-single](https://github.com/PR55/Capstone-Project/assets/56834312/93e8c0f1-2005-4130-a561-2416b6c0ad2f)
 # Product Create/Edit
+![product-form](https://github.com/PR55/Capstone-Project/assets/56834312/d5aa2751-a873-45fe-9c94-4d045e4da499)
+# User Management Page Products
+![profile-manage](https://github.com/PR55/Capstone-Project/assets/56834312/63bbebc4-fca7-44aa-b3a3-757e9a35f6e2)
 # Cart
+![cart](https://github.com/PR55/Capstone-Project/assets/56834312/edeff904-d4c0-4d31-b4e0-e2829cd223df)
 # Article Browser
 ![article-browser](https://github.com/PR55/Capstone-Project/assets/56834312/837d201b-4f40-48b8-9846-68adf5107eb5)
 # Article View Single
 ![article-view-single](https://github.com/PR55/Capstone-Project/assets/56834312/d0b9cf5b-bad6-4ca1-8596-6f7e99c03501)
 # Article Create/Edit
-# User Management Page
+![article-form](https://github.com/PR55/Capstone-Project/assets/56834312/74b6f183-e816-490c-a006-cf8c20b794e3)
+# User Management Page Articles
+![profile-manag2](https://github.com/PR55/Capstone-Project/assets/56834312/0696c3e9-cead-4d5c-a120-da101abf2f2e)
