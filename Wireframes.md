@@ -1,3 +1,7 @@
+#Styling:
+
+Background Color: #001
+
 # Splash Page
 ![homepage-Guest](https://github.com/PR55/Capstone-Project/assets/56834312/91c32df0-d9b0-47cf-b823-906617dd4779)
 # Logged In
