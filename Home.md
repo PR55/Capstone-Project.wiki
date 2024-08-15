@@ -4,4 +4,4 @@ Live Site:
 https://elot.onrender.com
 
 # DB Schema
-![ELot Schema](https://github.com/PR55/Capstone-Project/assets/56834312/eeac7357-02a3-4e22-ab84-c77d0801d9ac)
+![ELot Schema](https://github.com/user-attachments/assets/da1a8429-1c7b-4ced-8f3b-91bae965e023)
